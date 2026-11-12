@@ -1,0 +1,225 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "tictactoe:block/tictactoe_board_base"
+      }
+    },
+    {
+      "when": {
+        "cell_0": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_0_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_0": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_0_x"
+      }
+    },
+    {
+      "when": {
+        "cell_0": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_0_o"
+      }
+    },
+    {
+      "when": {
+        "cell_1": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_1_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_1": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_1_x"
+      }
+    },
+    {
+      "when": {
+        "cell_1": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_1_o"
+      }
+    },
+    {
+      "when": {
+        "cell_2": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_2_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_2": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_2_x"
+      }
+    },
+    {
+      "when": {
+        "cell_2": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_2_o"
+      }
+    },
+    {
+      "when": {
+        "cell_3": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_3_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_3": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_3_x"
+      }
+    },
+    {
+      "when": {
+        "cell_3": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_3_o"
+      }
+    },
+    {
+      "when": {
+        "cell_4": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_4_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_4": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_4_x"
+      }
+    },
+    {
+      "when": {
+        "cell_4": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_4_o"
+      }
+    },
+    {
+      "when": {
+        "cell_5": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_5_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_5": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_5_x"
+      }
+    },
+    {
+      "when": {
+        "cell_5": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_5_o"
+      }
+    },
+    {
+      "when": {
+        "cell_6": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_6_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_6": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_6_x"
+      }
+    },
+    {
+      "when": {
+        "cell_6": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_6_o"
+      }
+    },
+    {
+      "when": {
+        "cell_7": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_7_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_7": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_7_x"
+      }
+    },
+    {
+      "when": {
+        "cell_7": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_7_o"
+      }
+    },
+    {
+      "when": {
+        "cell_8": "empty"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_8_empty"
+      }
+    },
+    {
+      "when": {
+        "cell_8": "x"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_8_x"
+      }
+    },
+    {
+      "when": {
+        "cell_8": "o"
+      },
+      "apply": {
+        "model": "tictactoe:block/cell_8_o"
+      }
+    }
+  ]
+}

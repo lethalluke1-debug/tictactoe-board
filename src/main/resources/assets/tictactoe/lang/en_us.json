@@ -1,0 +1,7 @@
+{
+  "block.tictactoe.tictactoe_board": "Tic Tac Toe Board",
+  "message.tictactoe.turn": "%s's turn",
+  "message.tictactoe.win": "%s wins!",
+  "message.tictactoe.draw": "It's a draw!",
+  "message.tictactoe.reset": "Board cleared"
+}

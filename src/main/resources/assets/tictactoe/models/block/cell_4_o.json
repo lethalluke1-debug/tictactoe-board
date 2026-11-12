@@ -1,0 +1,6 @@
+{
+  "parent": "tictactoe:block/cell_4",
+  "textures": {
+    "board": "tictactoe:block/board_o"
+  }
+}

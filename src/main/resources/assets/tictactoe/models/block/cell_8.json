@@ -1,0 +1,32 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "#board"
+  },
+  "elements": [
+    {
+      "from": [
+        10.6667,
+        16,
+        10.6667
+      ],
+      "to": [
+        16.0,
+        16,
+        16.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#board",
+          "uv": [
+            10.6667,
+            10.6667,
+            16.0,
+            16.0
+          ],
+          "cullface": "up"
+        }
+      }
+    }
+  ]
+}
