@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "conditions": [{ "condition": "minecraft:survives_explosion" }],
+      "entries": [{ "type": "minecraft:item", "name": "tipjar:tip_jar" }],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "tipjar:blocks/tip_jar"
+}

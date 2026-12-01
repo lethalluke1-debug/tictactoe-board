@@ -1,0 +1,10 @@
+{
+  "block.tipjar.tip_jar": "Tip Jar",
+  "message.tipjar.tipped": "You tipped %s %sx %s",
+  "message.tipjar.received": "%s tipped you %sx %s!",
+  "message.tipjar.collected": "You collected %s tips",
+  "message.tipjar.empty": "Your tip jar is empty",
+  "message.tipjar.full": "This tip jar is full",
+  "message.tipjar.info": "%s's tip jar: %s tips inside",
+  "message.tipjar.not_owner": "Only %s can break this tip jar"
+}
