@@ -31,18 +31,56 @@ for y in (4, 6, 8):
     for x in range(4, 12): back.putpixel((x, y), BLACK)
 save(back, "monitor_back")
 
-# ultrawide screen: 32 x 16 used of a 32 x 32 texture
-scr = Image.new("RGBA", (32, 32), CLEAR)
-for y in range(16):
-    for x in range(32):
-        edge = x in (0, 31) or y in (0, 15)
+# ultrawide screen: drawn at 4x detail, 128 x 64 used of a 128 x 128 texture
+FONT = {  # 3 x 5 pixel letters
+    "A": ["010", "101", "111", "101", "101"], "B": ["110", "101", "110", "101", "110"],
+    "C": ["011", "100", "100", "100", "011"], "E": ["111", "100", "110", "100", "111"],
+    "H": ["101", "101", "111", "101", "101"], "I": ["111", "010", "010", "010", "111"],
+    "K": ["101", "101", "110", "101", "101"], "L": ["100", "100", "100", "100", "111"],
+    "O": ["010", "101", "101", "101", "010"], "R": ["110", "101", "110", "101", "101"],
+    "S": ["011", "100", "010", "001", "110"], "T": ["111", "010", "010", "010", "010"],
+    "U": ["101", "101", "101", "101", "111"], "Y": ["101", "101", "010", "010", "010"],
+    " ": ["000", "000", "000", "000", "000"],
+}
+def text_width(t, k): return len(t) * 4 * k - k
+def draw_text(img, t, x, y, k, col):
+    for ch in t:
+        for r, row in enumerate(FONT[ch]):
+            for c, bit in enumerate(row):
+                if bit == "1":
+                    for dy in range(k):
+                        for dx in range(k): img.putpixel((x + c * k + dx, y + r * k + dy), col)
+        x += 4 * k
+
+scr = Image.new("RGBA", (128, 128), CLEAR)
+for y in range(64):
+    for x in range(128):
+        edge = x < 2 or x > 125 or y < 2 or y > 61
         scr.putpixel((x, y), BLACK if edge else rgba("0c0d12"))
-for i, c in enumerate(["e0242c", "f08a24", "3fbf4a"]):           # desktop icons, top left
-    for dy in range(2):
-        for dx in range(2): scr.putpixel((2 + dx, 2 + i * 3 + dy), rgba(c))
-for x in range(9, 23): scr.putpixel((x, 13), rgba("1e2130"))       # taskbar
+# red subscribe button with rounded corners
+bx1, by1, bx2, by2 = 22, 8, 106, 30
+for y in range(by1, by2):
+    for x in range(bx1, bx2):
+        corner = (x in (bx1, bx2 - 1)) and (y in (by1, by2 - 1))
+        if not corner: scr.putpixel((x, y), rgba("e0242c"))
+for x in range(bx1 + 1, bx2 - 1): scr.putpixel((x, by2 - 1), rgba("a8141b"))   # button shadow
+draw_text(scr, "SUBSCRIBE", 64 - text_width("SUBSCRIBE", 2) // 2, 14, 2, WHITE)
+# "TO LETHALLUKEYT" underneath
+line = "TO LETHALLUKEYT"
+x0 = 64 - text_width(line, 2) // 2
+draw_text(scr, "TO ", x0, 37, 2, WHITE)
+draw_text(scr, "LETHALLUKEYT", x0 + 3 * 8, 37, 2, rgba("ff5a5a"))
+# little bell icon next to the button
+for (x, y) in [(112, 14), (111, 15), (112, 15), (113, 15), (110, 16), (111, 16), (112, 16), (113, 16), (114, 16),
+               (110, 17), (111, 17), (112, 17), (113, 17), (114, 17), (109, 18), (110, 18), (111, 18), (112, 18),
+               (113, 18), (114, 18), (115, 18), (112, 19)]:
+    scr.putpixel((x, y), WHITE2)
+# taskbar
+for y in range(54, 59):
+    for x in range(36, 92): scr.putpixel((x, y), rgba("1e2130"))
 for i, c in enumerate(["3b7dd8", "d0d0d0", "f0c040", "e0242c", "a070e0", "40c0c0"]):
-    scr.putpixel((10 + i * 2, 13), rgba(c))
+    for y in range(55, 58):
+        for x in range(40 + i * 8, 43 + i * 8): scr.putpixel((x, y), rgba(c))
 save(scr, "monitor_screen")
 
 # keyboard keys (tileable)

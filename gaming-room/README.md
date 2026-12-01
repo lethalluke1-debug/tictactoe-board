@@ -4,6 +4,10 @@ Adds a full gaming setup and a kit that builds a whole furnished gaming room.
 
 ![Furniture](preview_front.png)
 
+The monitor says **SUBSCRIBE TO LETHALLUKEYT**:
+
+![Monitor screen](preview_screen.png)
+
 **[Download gaming-room-1.0.0.jar](https://github.com/lethalluke1-debug/tictactoe-board/raw/main/gaming-room/gaming-room-1.0.0.jar)**
 
 ## Blocks
