@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "minecraft:glowstone",
+    "minecraft:iron_ingot",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "count": 1,
+    "id": "gamingroom:ring_light"
+  }
+}

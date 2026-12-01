@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "gamingroom:monitor",
+    "gamingroom:keyboard",
+    "gamingroom:microphone",
+    "gamingroom:laptop",
+    "gamingroom:pc_tower",
+    "gamingroom:ring_light",
+    "gamingroom:gaming_chair",
+    "minecraft:oak_planks",
+    "minecraft:white_concrete"
+  ],
+  "result": {
+    "count": 1,
+    "id": "gamingroom:gaming_room_kit"
+  }
+}

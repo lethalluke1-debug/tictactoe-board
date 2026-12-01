@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gamingroom:block/gaming_chair"
+    },
+    "facing=east": {
+      "model": "gamingroom:block/gaming_chair",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "gamingroom:block/gaming_chair",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "gamingroom:block/gaming_chair",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "gamingroom:monitor",
+    "gamingroom:keyboard"
+  ],
+  "result": {
+    "count": 1,
+    "id": "gamingroom:laptop"
+  }
+}

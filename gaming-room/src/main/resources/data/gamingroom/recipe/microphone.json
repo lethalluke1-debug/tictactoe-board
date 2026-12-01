@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "minecraft:red_wool",
+    "minecraft:iron_ingot",
+    "minecraft:black_carpet"
+  ],
+  "result": {
+    "count": 1,
+    "id": "gamingroom:microphone"
+  }
+}

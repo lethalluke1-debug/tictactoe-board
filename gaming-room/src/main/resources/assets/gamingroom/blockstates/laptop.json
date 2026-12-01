@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gamingroom:block/laptop"
+    },
+    "facing=east": {
+      "model": "gamingroom:block/laptop",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "gamingroom:block/laptop",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "gamingroom:block/laptop",
+      "y": 270
+    }
+  }
+}

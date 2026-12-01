@@ -1,0 +1,14 @@
+{
+  "block.gamingroom.monitor": "Ultrawide Monitor",
+  "block.gamingroom.keyboard": "Keyboard",
+  "block.gamingroom.microphone": "Microphone",
+  "block.gamingroom.laptop": "Gaming Laptop",
+  "block.gamingroom.pc_tower": "Gaming PC",
+  "block.gamingroom.ring_light": "Ring Light",
+  "block.gamingroom.gaming_chair": "Gaming Chair",
+  "item.gamingroom.gaming_room_kit": "Gaming Room Kit",
+  "entity.gamingroom.seat": "Seat",
+  "message.gamingroom.no_space": "Not enough space here: the room needs a clear 9 x 8 area, 6 blocks tall",
+  "message.gamingroom.built": "Gaming room built!",
+  "message.gamingroom.occupied": "Someone is already sitting here"
+}

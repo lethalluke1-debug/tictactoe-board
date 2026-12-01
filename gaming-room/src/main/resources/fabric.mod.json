@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "gamingroom",
+  "version": "${version}",
+  "name": "Gaming Room",
+  "description": "Adds a gaming setup (ultrawide monitor, PC, laptop, keyboard, mic, ring lights and a chair you can sit in) and a kit that builds a whole gaming room.",
+  "authors": ["lethalluke1-debug"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.gamingroom.GamingRoomMod"],
+    "client": ["com.gamingroom.GamingRoomClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

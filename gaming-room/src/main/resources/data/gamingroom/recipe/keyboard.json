@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "minecraft:black_carpet",
+    "minecraft:black_carpet",
+    "minecraft:stone_button",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "count": 1,
+    "id": "gamingroom:keyboard"
+  }
+}

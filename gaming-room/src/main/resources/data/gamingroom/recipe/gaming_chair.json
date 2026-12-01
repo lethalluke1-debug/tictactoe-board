@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "B": "minecraft:black_wool",
+    "R": "minecraft:red_wool",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "B  ",
+    "BRB",
+    "I I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "gamingroom:gaming_chair"
+  }
+}
