@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "treasurethrones:block/tin_can"
+    },
+    "facing=east": {
+      "model": "treasurethrones:block/tin_can",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "treasurethrones:block/tin_can",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "treasurethrones:block/tin_can",
+      "y": 270
+    }
+  }
+}

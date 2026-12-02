@@ -1,0 +1,220 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "treasurethrones:block/tin_can",
+    "tin": "treasurethrones:block/tin_can",
+    "inside": "treasurethrones:block/tin_can_inside"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        5,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tin",
+          "uv": [
+            0,
+            0,
+            4,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#tin",
+          "uv": [
+            0,
+            0,
+            4,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#tin",
+          "uv": [
+            0,
+            0,
+            4,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#tin",
+          "uv": [
+            0,
+            0,
+            4,
+            5
+          ]
+        },
+        "down": {
+          "texture": "#tin",
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.25,
+        4.5,
+        6.25
+      ],
+      "to": [
+        9.75,
+        4.5,
+        9.75
+      ],
+      "faces": {
+        "up": {
+          "texture": "#inside",
+          "uv": [
+            0,
+            0,
+            3.5,
+            3.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9,
+        5,
+        6.5
+      ],
+      "to": [
+        12,
+        5.25,
+        9.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#tin",
+          "uv": [
+            0,
+            0,
+            3,
+            3.0
+          ]
+        },
+        "down": {
+          "texture": "#tin",
+          "uv": [
+            0,
+            0,
+            3,
+            3.0
+          ]
+        },
+        "east": {
+          "texture": "#tin",
+          "uv": [
+            0,
+            0,
+            3.0,
+            0.25
+          ]
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.08,
+        1.08,
+        1.08
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.63,
+        0.63,
+        0.63
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.81,
+        0.81,
+        0.81
+      ]
+    }
+  }
+}

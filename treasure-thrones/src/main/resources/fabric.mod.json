@@ -3,7 +3,7 @@
   "id": "treasurethrones",
   "version": "${version}",
   "name": "Treasure Thrones",
-  "description": "Royal thrones you can sit on, piles of treasure, and two throne room scenes you can build instantly: the Emerald Vault and the Frost Palace.",
+  "description": "Rags to riches: two scenes you can build instantly, a run-down Poor Shack and a rich Emerald Vault throne room, plus sittable thrones and chairs and piles of treasure.",
   "authors": ["lethalluke1-debug"],
   "license": "MIT",
   "environment": "*",

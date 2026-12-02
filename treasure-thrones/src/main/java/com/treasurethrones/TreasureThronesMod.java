@@ -42,10 +42,21 @@ public class TreasureThronesMod implements ModInitializer {
     public static final Block ROYAL_CROWN = block("royal_crown", MapColor.COLOR_PURPLE, SoundType.WOOL, 0.5f, FurnitureBlock::new,
         new double[][]{{2.5, 0, 2.5, 13.5, 8, 13.5}});
 
+    public static final Block RICKETY_CHAIR = block("rickety_chair", MapColor.WOOD, SoundType.WOOD, 1.0f, ThroneBlock::new,
+        new double[][]{{2.5, 0, 2.5, 13.5, 7.5, 13.5}, {3, 7.5, 11.5, 13, 16, 13}});
+    public static final Block COPPER_COINS = block("copper_coins", MapColor.COLOR_ORANGE, SoundType.COPPER, 0.3f, FurnitureBlock::new,
+        new double[][]{{3, 0, 3, 13, 1, 13}});
+    public static final Block TIN_CAN = block("tin_can", MapColor.METAL, SoundType.METAL, 0.3f, FurnitureBlock::new,
+        new double[][]{{6, 0, 6, 10, 5, 10}});
+
+    // The two scenes: rich and poor
     public static final Item EMERALD_VAULT_KIT = item("emerald_vault_kit",
-        key -> new SceneKitItem(new Item.Properties().setId(key).stacksTo(16), SceneKitItem::emeraldVault));
-    public static final Item FROST_PALACE_KIT = item("frost_palace_kit",
-        key -> new SceneKitItem(new Item.Properties().setId(key).stacksTo(16), SceneKitItem::frostPalace));
+        key -> new SceneKitItem(new Item.Properties().setId(key).stacksTo(16),
+            ThroneRoom.HALF_WIDTH, ThroneRoom.DEPTH, ThroneRoom.HEIGHT,
+            (level, base, forward, right) -> ThroneRoom.build(level, base, forward, right, ThroneRoom.emeraldVault())));
+    public static final Item POOR_SHACK_KIT = item("poor_shack_kit",
+        key -> new SceneKitItem(new Item.Properties().setId(key).stacksTo(16),
+            PoorShack.HALF_WIDTH, PoorShack.DEPTH, PoorShack.HEIGHT, PoorShack::build));
 
     public static final EntityType<SeatEntity> SEAT = Registry.register(BuiltInRegistries.ENTITY_TYPE, id("seat"),
         EntityType.Builder.<SeatEntity>of(SeatEntity::new, MobCategory.MISC)

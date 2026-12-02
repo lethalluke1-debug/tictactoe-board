@@ -2,7 +2,7 @@ import json, os
 from PIL import Image
 A = "src/main/resources/assets/treasurethrones/"
 S = 8  # screen pixels per model pixel
-names = ["emerald_throne", "frost_throne", "royal_crown", "treasure_urn", "gold_bars", "gold_pile", "emerald_pile", "diamond_pile"]
+names = ["emerald_throne", "frost_throne", "royal_crown", "treasure_urn", "gold_bars", "gold_pile", "emerald_pile", "diamond_pile", "rickety_chair", "tin_can", "copper_coins"]
 tiles = []
 for n in names:
     m = json.load(open(A + f"models/block/{n}.json"))

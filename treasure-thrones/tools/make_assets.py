@@ -104,6 +104,29 @@ for i, c in enumerate(["e0242c", "3b7dd8", "17dd62", "e0242c"]):
         for dy in (1, 2): crown.putpixel((x + dx, dy), rgba(c))
 save(crown, "crown_band")
 
+
+# --- poor shack textures
+def old_wood():
+    img = speckle("7a6a55", ["6a5a46", "8a7a64", "5c4d3b"], 0.35, 31)
+    for y in (4, 9, 14):
+        for x in range(16): img.putpixel((x, y), rgba("4a3d2e"))   # plank gaps
+    for (x, y) in [(3, 1), (4, 2), (5, 2), (10, 6), (11, 7), (6, 11), (7, 12)]:
+        img.putpixel((x, y), rgba("3a2f23"))                        # cracks
+    return img
+save(old_wood(), "old_wood")
+copper = fill("c46a3a")
+for i in range(16):
+    copper.putpixel((i, 0), rgba("e8915e")); copper.putpixel((i, 15), rgba("8a4423"))
+for (x, y) in [(5, 6), (6, 6), (9, 9), (10, 9)]: copper.putpixel((x, y), rgba("4f9a7c"))  # tarnish
+save(copper, "copper_coin")
+tin = speckle("9aa0a6", ["b6bcc2", "7e848a"], 0.3, 33)
+for x in range(16):
+    tin.putpixel((x, 2), rgba("6b7076")); tin.putpixel((x, 12), rgba("6b7076"))
+for (x, y) in [(4, 6), (5, 7), (11, 5)]: tin.putpixel((x, y), rgba("8a5a3a"))           # rust
+save(tin, "tin_can")
+tin_in = fill("4a4e52")
+save(tin_in, "tin_can_inside")
+
 # Scene kit item icons: a scroll with a throne drawn on it
 def kit(accent, accent2, name):
     img = Image.new("RGBA", (16, 16), CLEAR)
@@ -119,7 +142,7 @@ def kit(accent, accent2, name):
     img.putpixel((7, 4), rgba("f1c232")); img.putpixel((8, 4), rgba("f1c232"))
     save(img, name, ITEMTEX)
 kit("1f8a4c", "2f3036", "emerald_vault_kit")
-kit("244f9e", "dfeef8", "frost_palace_kit")
+kit("7a6a55", "5c4d3b", "poor_shack_kit")
 
 # ---------------------------------------------------------------- models
 def dump(path, obj):
@@ -222,15 +245,41 @@ crown.append(box((7.5, 5, 7.5), (8.5, 7.5, 8.5), "#gem", glow=8))
 model("royal_crown", {"particle": T("crown_band"), "band": T("crown_band"), "velvet": T("velvet_purple"),
                       "gem": T("gem_emerald")}, crown, display=scaled_display(0.7, 1))
 
+
+# rickety chair: one leg is short, the back is missing a slat
+model("rickety_chair", {"particle": T("old_wood"), "wood": T("old_wood")}, [
+    box((3, 0, 3), (4.5, 6, 4.5), "#wood"),
+    box((11.5, 0, 3), (13, 6, 4.5), "#wood"),
+    box((3, 0, 11.5), (4.5, 6, 13), "#wood"),
+    box((11.5, 0.75, 11.5), (13, 6, 13), "#wood"),                  # the wobbly short leg
+    box((2.5, 6, 2.5), (13.5, 7.5, 13.5), "#wood"),
+    box((3, 7.5, 11.5), (4.5, 18, 13), "#wood"),
+    box((11.5, 7.5, 11.5), (13, 16.5, 13), "#wood"),                # one back post broke off lower
+    box((4.5, 15, 11.75), (11.5, 16.5, 12.75), "#wood"),
+    box((4.5, 10, 11.75), (9, 11.25, 12.75), "#wood"),              # half a slat
+], display=scaled_display(0.55))
+
+coins = []
+for (x, z) in [(4, 5), (9, 8), (6, 11), (11, 4)]:
+    coins.append(box((x, 0, z), (x + 2, 0.5, z + 2), "#coin"))
+coins.append(box((9.5, 0.5, 8.5), (11.5, 1, 10.5), "#coin"))
+model("copper_coins", {"particle": T("copper_coin"), "coin": T("copper_coin")}, coins, display=scaled_display(0.9, 3))
+
+model("tin_can", {"particle": T("tin_can"), "tin": T("tin_can"), "inside": T("tin_can_inside")}, [
+    box((6, 0, 6), (10, 5, 10), "#tin", faces=("north", "south", "east", "west", "down")),
+    box((6.25, 4.5, 6.25), (9.75, 4.5, 9.75), "#inside", faces=("up",)),  # dark, empty inside
+    box((9, 5, 6.5), (12, 5.25, 9.5), "#tin", faces=("up", "down", "east")),   # the torn-open lid
+], display=scaled_display(0.9, 2))
+
 FACING = ("emerald_throne", "frost_throne", "gold_pile", "emerald_pile", "diamond_pile", "gold_bars",
-          "treasure_urn", "royal_crown")
+          "treasure_urn", "royal_crown", "rickety_chair", "copper_coins", "tin_can")
 for name in FACING:
     dump(os.path.join(ROOT, "blockstates", name + ".json"), {"variants": {
         f"facing={f}": ({"model": f"treasurethrones:block/{name}", "y": r} if r else {"model": f"treasurethrones:block/{name}"})
         for f, r in (("north", 0), ("east", 90), ("south", 180), ("west", 270))}})
     dump(os.path.join(ROOT, "items", name + ".json"),
          {"model": {"type": "minecraft:model", "model": f"treasurethrones:block/{name}"}})
-for kitname in ("emerald_vault_kit", "frost_palace_kit"):
+for kitname in ("emerald_vault_kit", "poor_shack_kit"):
     dump(os.path.join(ROOT, "models", "item", kitname + ".json"),
          {"parent": "minecraft:item/generated", "textures": {"layer0": f"treasurethrones:item/{kitname}"}})
     dump(os.path.join(ROOT, "items", kitname + ".json"),

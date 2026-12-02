@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "S": "minecraft:stick",
+    "P": "#minecraft:wooden_slabs"
+  },
+  "pattern": [
+    "S  ",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:rickety_chair"
+  }
+}

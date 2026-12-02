@@ -7,10 +7,13 @@
   "block.treasurethrones.gold_bars": "Stack of Gold Bars",
   "block.treasurethrones.treasure_urn": "Treasure Urn",
   "block.treasurethrones.royal_crown": "Royal Crown",
-  "item.treasurethrones.emerald_vault_kit": "Emerald Vault Scene",
-  "item.treasurethrones.frost_palace_kit": "Frost Palace Scene",
+  "item.treasurethrones.emerald_vault_kit": "Emerald Vault Scene (Rich)",
   "entity.treasurethrones.seat": "Seat",
-  "message.treasurethrones.no_space": "Not enough space here: the scene needs a clear 11 x 10 area, 7 blocks tall",
+  "message.treasurethrones.no_space": "Not enough space here: this scene needs a clear %s x %s area, %s blocks tall",
   "message.treasurethrones.built": "Your throne room is ready!",
-  "message.treasurethrones.occupied": "Someone is already sitting on this throne"
+  "message.treasurethrones.occupied": "Someone is already sitting here",
+  "block.treasurethrones.rickety_chair": "Rickety Chair",
+  "block.treasurethrones.copper_coins": "A Few Copper Coins",
+  "block.treasurethrones.tin_can": "Empty Tin Can",
+  "item.treasurethrones.poor_shack_kit": "Poor Shack Scene (Poor)"
 }

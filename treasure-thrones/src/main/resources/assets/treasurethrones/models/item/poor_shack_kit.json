@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "treasurethrones:item/frost_palace_kit"
+    "layer0": "treasurethrones:item/poor_shack_kit"
   }
 }

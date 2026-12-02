@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "treasurethrones:rickety_chair",
+    "treasurethrones:copper_coins",
+    "treasurethrones:tin_can",
+    "minecraft:cobblestone",
+    "minecraft:hay_block",
+    "minecraft:cobweb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:poor_shack_kit"
+  }
+}

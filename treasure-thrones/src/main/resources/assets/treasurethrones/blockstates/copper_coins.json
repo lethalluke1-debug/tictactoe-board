@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "treasurethrones:block/copper_coins"
+    },
+    "facing=east": {
+      "model": "treasurethrones:block/copper_coins",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "treasurethrones:block/copper_coins",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "treasurethrones:block/copper_coins",
+      "y": 270
+    }
+  }
+}
