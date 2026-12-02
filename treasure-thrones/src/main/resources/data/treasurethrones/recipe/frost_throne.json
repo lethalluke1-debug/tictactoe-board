@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "D": "minecraft:diamond",
+    "V": "minecraft:blue_wool",
+    "P": "minecraft:packed_ice"
+  },
+  "pattern": [
+    " D ",
+    "PVP",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:frost_throne"
+  }
+}

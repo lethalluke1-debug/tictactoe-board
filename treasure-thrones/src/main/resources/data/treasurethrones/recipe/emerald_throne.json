@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "E": "minecraft:emerald",
+    "V": "minecraft:green_wool",
+    "D": "minecraft:polished_deepslate"
+  },
+  "pattern": [
+    " E ",
+    "DVD",
+    "DDD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:emerald_throne"
+  }
+}

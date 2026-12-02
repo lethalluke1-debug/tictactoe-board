@@ -1,0 +1,16 @@
+{
+  "block.treasurethrones.emerald_throne": "Emerald Throne",
+  "block.treasurethrones.frost_throne": "Frost Throne",
+  "block.treasurethrones.gold_pile": "Pile of Gold",
+  "block.treasurethrones.emerald_pile": "Pile of Emeralds",
+  "block.treasurethrones.diamond_pile": "Pile of Diamonds",
+  "block.treasurethrones.gold_bars": "Stack of Gold Bars",
+  "block.treasurethrones.treasure_urn": "Treasure Urn",
+  "block.treasurethrones.royal_crown": "Royal Crown",
+  "item.treasurethrones.emerald_vault_kit": "Emerald Vault Scene",
+  "item.treasurethrones.frost_palace_kit": "Frost Palace Scene",
+  "entity.treasurethrones.seat": "Seat",
+  "message.treasurethrones.no_space": "Not enough space here: the scene needs a clear 11 x 10 area, 7 blocks tall",
+  "message.treasurethrones.built": "Your throne room is ready!",
+  "message.treasurethrones.occupied": "Someone is already sitting on this throne"
+}

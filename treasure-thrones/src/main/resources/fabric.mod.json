@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "treasurethrones",
+  "version": "${version}",
+  "name": "Treasure Thrones",
+  "description": "Royal thrones you can sit on, piles of treasure, and two throne room scenes you can build instantly: the Emerald Vault and the Frost Palace.",
+  "authors": ["lethalluke1-debug"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.treasurethrones.TreasureThronesMod"],
+    "client": ["com.treasurethrones.TreasureThronesClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

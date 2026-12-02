@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "treasurethrones:block/treasure_urn"
+    },
+    "facing=east": {
+      "model": "treasurethrones:block/treasure_urn",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "treasurethrones:block/treasure_urn",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "treasurethrones:block/treasure_urn",
+      "y": 270
+    }
+  }
+}

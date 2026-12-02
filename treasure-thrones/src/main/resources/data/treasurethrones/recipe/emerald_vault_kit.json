@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "treasurethrones:emerald_throne",
+    "treasurethrones:emerald_pile",
+    "treasurethrones:gold_pile",
+    "treasurethrones:gold_bars",
+    "treasurethrones:royal_crown",
+    "treasurethrones:treasure_urn",
+    "minecraft:deepslate_tiles"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:emerald_vault_kit"
+  }
+}

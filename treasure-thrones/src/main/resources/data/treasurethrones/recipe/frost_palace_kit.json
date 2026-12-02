@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "treasurethrones:frost_throne",
+    "treasurethrones:diamond_pile",
+    "treasurethrones:gold_pile",
+    "treasurethrones:gold_bars",
+    "treasurethrones:royal_crown",
+    "treasurethrones:treasure_urn",
+    "minecraft:packed_ice"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:frost_palace_kit"
+  }
+}

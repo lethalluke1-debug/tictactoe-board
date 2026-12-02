@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "E": "minecraft:emerald",
+    "P": "minecraft:purple_wool"
+  },
+  "pattern": [
+    "GEG",
+    "GGG",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:royal_crown"
+  }
+}

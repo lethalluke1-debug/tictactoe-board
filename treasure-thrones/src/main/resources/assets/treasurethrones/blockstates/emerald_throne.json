@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "treasurethrones:block/emerald_throne"
+    },
+    "facing=east": {
+      "model": "treasurethrones:block/emerald_throne",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "treasurethrones:block/emerald_throne",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "treasurethrones:block/emerald_throne",
+      "y": 270
+    }
+  }
+}
