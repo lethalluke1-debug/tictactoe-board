@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "minecraft:chest",
+    "treasurethrones:gold_pile",
+    "minecraft:emerald",
+    "minecraft:diamond"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:overflowing_chest"
+  }
+}

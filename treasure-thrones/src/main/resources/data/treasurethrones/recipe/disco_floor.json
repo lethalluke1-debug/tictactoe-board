@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "minecraft:glass",
+    "minecraft:glowstone_dust",
+    "minecraft:magenta_dye",
+    "minecraft:light_blue_dye"
+  ],
+  "result": {
+    "count": 4,
+    "id": "treasurethrones:disco_floor"
+  }
+}

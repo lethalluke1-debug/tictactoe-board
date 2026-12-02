@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "treasurethrones:block/gold_chandelier"
+    },
+    "facing=east": {
+      "model": "treasurethrones:block/gold_chandelier",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "treasurethrones:block/gold_chandelier",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "treasurethrones:block/gold_chandelier",
+      "y": 270
+    }
+  }
+}

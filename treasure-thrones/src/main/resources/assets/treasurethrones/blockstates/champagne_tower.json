@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "treasurethrones:block/champagne_tower"
+    },
+    "facing=east": {
+      "model": "treasurethrones:block/champagne_tower",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "treasurethrones:block/champagne_tower",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "treasurethrones:block/champagne_tower",
+      "y": 270
+    }
+  }
+}

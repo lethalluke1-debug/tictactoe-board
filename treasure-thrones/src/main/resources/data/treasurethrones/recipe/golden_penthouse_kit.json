@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "treasurethrones:golden_throne",
+    "treasurethrones:dj_booth",
+    "treasurethrones:disco_floor",
+    "treasurethrones:champagne_tower",
+    "treasurethrones:cash_stack",
+    "treasurethrones:gold_chandelier",
+    "treasurethrones:overflowing_chest",
+    "treasurethrones:golden_trophy",
+    "minecraft:gold_block"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:golden_penthouse_kit"
+  }
+}

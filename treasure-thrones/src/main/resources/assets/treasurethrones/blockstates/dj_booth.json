@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,playing=true": {
+      "model": "treasurethrones:block/dj_booth"
+    },
+    "facing=north,playing=false": {
+      "model": "treasurethrones:block/dj_booth"
+    },
+    "facing=east,playing=true": {
+      "model": "treasurethrones:block/dj_booth",
+      "y": 90
+    },
+    "facing=east,playing=false": {
+      "model": "treasurethrones:block/dj_booth",
+      "y": 90
+    },
+    "facing=south,playing=true": {
+      "model": "treasurethrones:block/dj_booth",
+      "y": 180
+    },
+    "facing=south,playing=false": {
+      "model": "treasurethrones:block/dj_booth",
+      "y": 180
+    },
+    "facing=west,playing=true": {
+      "model": "treasurethrones:block/dj_booth",
+      "y": 270
+    },
+    "facing=west,playing=false": {
+      "model": "treasurethrones:block/dj_booth",
+      "y": 270
+    }
+  }
+}

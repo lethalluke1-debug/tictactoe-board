@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "R": "minecraft:redstone",
+    "V": "minecraft:red_wool",
+    "G": "minecraft:gold_block"
+  },
+  "pattern": [
+    " R ",
+    "GVG",
+    "GGG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:golden_throne"
+  }
+}

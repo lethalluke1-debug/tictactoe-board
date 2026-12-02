@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "C": "minecraft:iron_chain",
+    "G": "minecraft:gold_ingot",
+    "T": "minecraft:candle",
+    "D": "minecraft:diamond"
+  },
+  "pattern": [
+    " C ",
+    "GTG",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:gold_chandelier"
+  }
+}

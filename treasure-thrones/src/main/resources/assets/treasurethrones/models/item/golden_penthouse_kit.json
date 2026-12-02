@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "treasurethrones:item/golden_penthouse_kit"
+  }
+}

@@ -15,5 +15,18 @@
   "block.treasurethrones.rickety_chair": "Rickety Chair",
   "block.treasurethrones.copper_coins": "A Few Copper Coins",
   "block.treasurethrones.tin_can": "Empty Tin Can",
-  "item.treasurethrones.poor_shack_kit": "Poor Shack Scene (Poor)"
+  "item.treasurethrones.poor_shack_kit": "Poor Shack Scene (Poor)",
+  "block.treasurethrones.golden_throne": "Golden Throne",
+  "block.treasurethrones.cash_stack": "Stack of Cash",
+  "block.treasurethrones.champagne_tower": "Champagne Tower",
+  "block.treasurethrones.gold_chandelier": "Gold Chandelier",
+  "block.treasurethrones.disco_floor": "Disco Floor",
+  "block.treasurethrones.dj_booth": "DJ Booth",
+  "block.treasurethrones.speaker": "Speaker",
+  "block.treasurethrones.vip_rope": "VIP Rope",
+  "block.treasurethrones.overflowing_chest": "Overflowing Treasure Chest",
+  "block.treasurethrones.golden_trophy": "Golden Trophy",
+  "item.treasurethrones.golden_penthouse_kit": "Golden Penthouse Scene (Richest)",
+  "message.treasurethrones.music_on": "The party is on!",
+  "message.treasurethrones.music_off": "Music off"
 }

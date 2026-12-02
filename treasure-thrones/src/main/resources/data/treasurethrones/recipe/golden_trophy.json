@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "B": "minecraft:blackstone"
+  },
+  "pattern": [
+    "G G",
+    " G ",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:golden_trophy"
+  }
+}

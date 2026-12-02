@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "key": {
+    "B": "minecraft:black_concrete",
+    "N": "minecraft:note_block"
+  },
+  "pattern": [
+    "BNB",
+    "BNB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treasurethrones:speaker"
+  }
+}

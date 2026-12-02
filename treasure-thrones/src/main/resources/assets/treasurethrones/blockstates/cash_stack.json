@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "treasurethrones:block/cash_stack"
+    },
+    "facing=east": {
+      "model": "treasurethrones:block/cash_stack",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "treasurethrones:block/cash_stack",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "treasurethrones:block/cash_stack",
+      "y": 270
+    }
+  }
+}

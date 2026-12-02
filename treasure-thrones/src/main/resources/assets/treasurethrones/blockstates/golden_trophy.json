@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "treasurethrones:block/golden_trophy"
+    },
+    "facing=east": {
+      "model": "treasurethrones:block/golden_trophy",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "treasurethrones:block/golden_trophy",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "treasurethrones:block/golden_trophy",
+      "y": 270
+    }
+  }
+}
