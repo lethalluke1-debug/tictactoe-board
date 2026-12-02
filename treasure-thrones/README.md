@@ -4,7 +4,7 @@ Rags to riches: three scenes that build themselves, a run-down **Poor Shack**, a
 
 ![Blocks](preview_front.png)
 
-**[Download treasure-thrones-1.0.0.jar](https://github.com/lethalluke1-debug/tictactoe-board/raw/main/treasure-thrones/treasure-thrones-1.0.0.jar)**
+**[Download treasure-thrones-1.1.0.jar](https://github.com/lethalluke1-debug/tictactoe-board/raw/main/treasure-thrones/treasure-thrones-1.1.0.jar)**
 
 ## Two scenes: poor and rich
 Right-click the ground with a scene item and it builds in front of you, with the door facing you.
@@ -83,4 +83,4 @@ Everything faces you when you place it.
   - Emerald Vault: emerald throne + emerald pile + gold pile + gold bars + crown + urn + deepslate tiles
 
 ## Install
-Put `treasure-thrones-1.0.0.jar` and **Fabric API** (26.2) in your `mods` folder.
+Put `treasure-thrones-1.1.0.jar` and **Fabric API** (26.2) in your `mods` folder.
