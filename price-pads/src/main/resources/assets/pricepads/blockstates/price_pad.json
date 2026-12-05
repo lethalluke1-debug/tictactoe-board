@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "pricepads:block/price_pad"},
+    "facing=east": {"model": "pricepads:block/price_pad", "y": 90},
+    "facing=south": {"model": "pricepads:block/price_pad", "y": 180},
+    "facing=west": {"model": "pricepads:block/price_pad", "y": 270}
+  }
+}

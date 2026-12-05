@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pricepads",
+  "version": "${version}",
+  "name": "Price Pads",
+  "description": "Lime green pads with an item and a price from 1 to 500 dollars shown flat on top. Give them out with /pricepad <players> <price> [item].",
+  "authors": ["lethalluke1-debug"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pricepads.PricePadsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
