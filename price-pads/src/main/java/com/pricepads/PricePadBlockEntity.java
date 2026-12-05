@@ -81,7 +81,7 @@ public class PricePadBlockEntity extends BlockEntity {
     private void spawnDisplays(ServerLevel level) {
         RegistryOps<Tag> ops = level.registryAccess().createSerializationContext(NbtOps.INSTANCE);
         float yaw = getBlockState().getValue(PricePadBlock.FACING).toYRot();
-        double x = worldPosition.getX() + 0.5, y = worldPosition.getY() + 2 / 16.0, z = worldPosition.getZ() + 0.5;
+        double x = worldPosition.getX() + 0.5, y = worldPosition.getY() + 0.02, z = worldPosition.getZ() + 0.5;
 
         // "$price" in the Minecraft font, centred on the pad, with a black outline made of 8 shadow copies
         String text = "$" + price;

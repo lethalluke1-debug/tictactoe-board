@@ -1,50 +1,26 @@
-"""Draws the lime price pad textures."""
+"""Draws the price pad's inventory icon: a white "$" with a black outline. The placed pad is invisible."""
 from PIL import Image
 import os, sys
 out = sys.argv[1]
-N = 32
-LIME = (106, 214, 38)
-DARK = (78, 170, 24)
-LIGHT = (150, 240, 80)
-PALE = (186, 250, 120)
-
-top = Image.new("RGBA", (N, N), LIME)
-p = top.load()
-for x in range(N):
-    for y in range(N):
-        edge = min(x, y, N - 1 - x, N - 1 - y)
-        if edge == 0:
-            p[x, y] = DARK
-        elif edge in (3, 4):
-            # blocky lighter-green inner border, with notched corners like the reference
-            p[x, y] = LIGHT
-        # small pale squares along the inner border
-        if edge == 3 and (x + y) % 6 == 0:
-            p[x, y] = PALE
-# subtle speckle so it does not look flat
-import random
-random.seed(7)
-for _ in range(40):
-    x, y = random.randrange(6, N - 6), random.randrange(6, N - 6)
-    if min(x, y, N - 1 - x, N - 1 - y) > 5:
-        r, g, b, a = p[x, y]
-        p[x, y] = (r - 8, g - 10, b - 4, a)
-# see-through: the middle is faint, the borders a bit stronger
-for x in range(N):
-    for y in range(N):
-        r, g, b, a = p[x, y]
-        edge = min(x, y, N - 1 - x, N - 1 - y)
-        p[x, y] = (r, g, b, 170 if edge == 0 else 150 if edge in (3, 4) else 90)
-top.save(os.path.join(out, "price_pad_top.png"))
-
-side = Image.new("RGBA", (N, N), DARK)
-s = side.load()
-for x in range(N):
-    for y in range(N):
-        if y <= 1:
-            s[x, y] = LIGHT
-for x in range(N):
-    for y in range(N):
-        r, g, b, a = s[x, y]
-        s[x, y] = (r, g, b, 150)
-side.save(os.path.join(out, "price_pad_side.png"))
+DOLLAR = [
+    "..#..",
+    ".####",
+    "#.#..",
+    ".###.",
+    "..#.#",
+    "####.",
+    "..#..",
+]
+S = 2  # pixel size
+img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+p = img.load()
+ox, oy = (16 - 5 * S) // 2, (16 - 7 * S) // 2
+cells = [(ox + c * S + i, oy + r * S + j) for r, row in enumerate(DOLLAR) for c, ch in enumerate(row) if ch == "#" for i in range(S) for j in range(S)]
+for x, y in cells:
+    for dx in (-1, 0, 1):
+        for dy in (-1, 0, 1):
+            if 0 <= x + dx < 16 and 0 <= y + dy < 16:
+                p[x + dx, y + dy] = (0, 0, 0, 255)
+for x, y in cells:
+    p[x, y] = (255, 255, 255, 255)
+img.save(os.path.join(out, "price_pad.png"))

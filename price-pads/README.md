@@ -1,8 +1,8 @@
 # Price Pads (Minecraft Java 26.2, Fabric)
 
-**Download:** [price-pads-1.1.0.jar](https://github.com/lethalluke1-debug/tictactoe-board/raw/main/price-pads/price-pads-1.1.0.jar)
+**Download:** [price-pads-1.2.0.jar](https://github.com/lethalluke1-debug/tictactoe-board/raw/main/price-pads/price-pads-1.2.0.jar)
 
-A see-through lime green pad with a price from **$1 to $500** in the middle, in the Minecraft font with a black outline.
+An invisible pad that shows just a price from **$1 to $500**, lying flat on the ground in the Minecraft font with a black outline.
 
 ## Command (needs op / cheats)
 
@@ -13,9 +13,9 @@ A see-through lime green pad with a price from **$1 to $500** in the middle, in 
 - `/pricepad @a 500` gives everyone a **$500** pad
 - `/pricepad @p 1` gives the nearest player a **$1** pad
 
-Place the pad and the price appears on top, facing you.
+Place the pad and the price appears on the ground, facing you. You can walk through it.
 
-- Right-click a pad to see its price.
+- Right-click the price to see it in chat.
 - Breaking a pad in Survival gives back the same pad (same price).
 
 Needs Fabric Loader and Fabric API.
