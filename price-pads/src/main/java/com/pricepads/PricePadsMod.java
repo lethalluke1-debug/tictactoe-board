@@ -10,14 +10,11 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.EntityArgument;
-import net.minecraft.commands.arguments.item.ItemArgument;
-import net.minecraft.core.HolderLookup;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
-import net.minecraft.nbt.NbtOps;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
@@ -26,9 +23,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.CustomData;
-import net.minecraft.world.item.component.ItemLore;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -36,7 +31,6 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.Collection;
-import java.util.List;
 import java.util.Set;
 
 public class PricePadsMod implements ModInitializer {
@@ -44,7 +38,6 @@ public class PricePadsMod implements ModInitializer {
     public static final int MIN_PRICE = 1;
     public static final int MAX_PRICE = 500;
     static final String PRICE_KEY = "pricepad_price";
-    static final String ITEM_KEY = "pricepad_item";
 
     public static final Block PRICE_PAD = Registry.register(BuiltInRegistries.BLOCK, id("price_pad"),
         new PricePadBlock(BlockBehaviour.Properties.of()
@@ -75,41 +68,32 @@ public class PricePadsMod implements ModInitializer {
                 .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
                 .then(Commands.argument("targets", EntityArgument.players())
                     .then(Commands.argument("price", IntegerArgumentType.integer(MIN_PRICE, MAX_PRICE))
-                        .executes(ctx -> give(ctx, new ItemStack(Items.ELYTRA)))
-                        .then(Commands.argument("item", ItemArgument.item(buildContext))
-                            .executes(ctx -> give(ctx, ItemArgument.getItem(ctx, "item").createItemStack(1))))))));
+                        .executes(PricePadsMod::give)))));
     }
 
-    /** /pricepad <targets> <price> [item]: gives each target a pad that shows the item and "$price". */
-    private static int give(CommandContext<CommandSourceStack> ctx, ItemStack icon) throws CommandSyntaxException {
+    /** /pricepad <targets> <price>: gives each target a pad that shows "$price". */
+    private static int give(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
         Collection<ServerPlayer> targets = EntityArgument.getPlayers(ctx, "targets");
         int price = IntegerArgumentType.getInteger(ctx, "price");
         for (ServerPlayer player : targets) {
-            ItemStack pad = makePad(player.level().registryAccess(), price, icon);
+            ItemStack pad = makePad(price);
             if (!player.getInventory().add(pad)) {
                 player.drop(pad, false);
             }
         }
-        Component what = Component.literal("$" + price + " Price Pad (" ).append(icon.getHoverName()).append(")");
+        Component what = Component.literal("$" + price + " Price Pad");
         ctx.getSource().sendSuccess(() -> Component.literal("Gave ").append(what)
             .append(" to " + targets.size() + (targets.size() == 1 ? " player" : " players")), true);
         return targets.size();
     }
 
-    /** A price pad item that remembers its price and icon. */
-    static ItemStack makePad(HolderLookup.Provider registries, int price, ItemStack icon) {
+    /** A price pad item that remembers its price. */
+    static ItemStack makePad(int price) {
         ItemStack pad = new ItemStack(PRICE_PAD_ITEM);
         CompoundTag tag = new CompoundTag();
         tag.putInt(PRICE_KEY, price);
-        ItemStack one = icon.copyWithCount(1);
-        if (!one.isEmpty()) {
-            ItemStack.CODEC.encodeStart(registries.createSerializationContext(NbtOps.INSTANCE), one)
-                .result().ifPresent(t -> tag.put(ITEM_KEY, t));
-        }
         pad.set(DataComponents.CUSTOM_DATA, CustomData.of(tag));
         pad.set(DataComponents.CUSTOM_NAME, Component.literal("$" + price + " Price Pad").withStyle(ChatFormatting.GREEN));
-        pad.set(DataComponents.LORE, new ItemLore(List.of(
-            Component.literal("Shows: ").append(one.getHoverName()).withStyle(ChatFormatting.GRAY))));
         return pad;
     }
 }

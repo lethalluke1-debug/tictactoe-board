@@ -3,7 +3,7 @@
   "id": "pricepads",
   "version": "${version}",
   "name": "Price Pads",
-  "description": "Lime green pads with an item and a price from 1 to 500 dollars shown flat on top. Give them out with /pricepad <players> <price> [item].",
+  "description": "See-through lime pads with a price from 1 to 500 dollars shown flat on top. Give them out with /pricepad <players> <price>.",
   "authors": ["lethalluke1-debug"],
   "license": "MIT",
   "environment": "*",

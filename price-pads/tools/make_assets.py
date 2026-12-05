@@ -29,6 +29,12 @@ for _ in range(40):
     if min(x, y, N - 1 - x, N - 1 - y) > 5:
         r, g, b, a = p[x, y]
         p[x, y] = (r - 8, g - 10, b - 4, a)
+# see-through: the middle is faint, the borders a bit stronger
+for x in range(N):
+    for y in range(N):
+        r, g, b, a = p[x, y]
+        edge = min(x, y, N - 1 - x, N - 1 - y)
+        p[x, y] = (r, g, b, 170 if edge == 0 else 150 if edge in (3, 4) else 90)
 top.save(os.path.join(out, "price_pad_top.png"))
 
 side = Image.new("RGBA", (N, N), DARK)
@@ -37,4 +43,8 @@ for x in range(N):
     for y in range(N):
         if y <= 1:
             s[x, y] = LIGHT
+for x in range(N):
+    for y in range(N):
+        r, g, b, a = s[x, y]
+        s[x, y] = (r, g, b, 150)
 side.save(os.path.join(out, "price_pad_side.png"))

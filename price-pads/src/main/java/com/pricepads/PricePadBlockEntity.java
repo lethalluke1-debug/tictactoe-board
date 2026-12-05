@@ -18,21 +18,18 @@ import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.EntityProcessor;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.phys.AABB;
 
-/** Remembers a pad's price and icon, and owns the display entities that draw them on top. */
+/** Remembers a pad's price, and owns the display entities that draw them on top. */
 public class PricePadBlockEntity extends BlockEntity {
     private static final String DISPLAY_TAG = "pricepads_display";
     private static final float TILT = (float) Math.sqrt(0.5); // -90 degrees around X = lying flat, facing up
 
     private int price = PricePadsMod.MIN_PRICE;
-    private ItemStack icon = new ItemStack(Items.ELYTRA);
 
     public PricePadBlockEntity(BlockPos pos, BlockState state) {
         super(PricePadsMod.PRICE_PAD_ENTITY, pos, state);
@@ -42,13 +39,8 @@ public class PricePadBlockEntity extends BlockEntity {
         return price;
     }
 
-    public ItemStack icon() {
-        return icon;
-    }
-
-    void configure(ServerLevel level, int price, ItemStack icon) {
+    void configure(ServerLevel level, int price) {
         this.price = price;
-        this.icon = icon.copyWithCount(1);
         setChanged();
         removeDisplays(level);
         spawnDisplays(level);
@@ -58,16 +50,12 @@ public class PricePadBlockEntity extends BlockEntity {
     protected void saveAdditional(ValueOutput output) {
         super.saveAdditional(output);
         output.putInt("price", price);
-        if (!icon.isEmpty()) {
-            output.store("icon", ItemStack.CODEC, icon);
-        }
     }
 
     @Override
     protected void loadAdditional(ValueInput input) {
         super.loadAdditional(input);
         price = input.getIntOr("price", PricePadsMod.MIN_PRICE);
-        icon = input.read("icon", ItemStack.CODEC).orElse(new ItemStack(Items.ELYTRA));
     }
 
     @Override
@@ -94,12 +82,6 @@ public class PricePadBlockEntity extends BlockEntity {
         RegistryOps<Tag> ops = level.registryAccess().createSerializationContext(NbtOps.INSTANCE);
         float yaw = getBlockState().getValue(PricePadBlock.FACING).toYRot();
         double x = worldPosition.getX() + 0.5, y = worldPosition.getY() + 2 / 16.0, z = worldPosition.getZ() + 0.5;
-
-        // the item, lying flat in the middle of the pad
-        CompoundTag item = base(0, 0.006f, 0, 0.8f);
-        ItemStack.CODEC.encodeStart(ops, icon).result().ifPresent(t -> item.put("item", t));
-        item.putString("item_display", "gui");
-        spawn(level, EntityTypes.ITEM_DISPLAY, item, x, y, z, yaw);
 
         // "$price" in the Minecraft font, centred on the pad, with a black outline made of 8 shadow copies
         String text = "$" + price;
